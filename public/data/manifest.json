@@ -1,0 +1,62 @@
+{
+  "generatedBy": "scripts/fetch-data.mjs",
+  "generator": "Cartographer data build",
+  "files": [
+    {
+      "file": "capitals.geo.json",
+      "bytes": 35995,
+      "features": 198,
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
+      "licence": "Natural Earth — public domain (https://www.naturalearthdata.com/about/terms-of-use/)",
+      "sha256": "31ecbddce80d1a01abebc0f0252e1427e43a83c9dd01e254d43a3b2299732f02"
+    },
+    {
+      "file": "countries-110m.topo.json",
+      "bytes": 106175,
+      "features": 177,
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json",
+      "licence": "world-atlas (ISC) — derived from Natural Earth, public domain (https://github.com/topojson/world-atlas)",
+      "sha256": "6238a4e92d7ed03f3261d9831146ec13f7d1ea256138794f6c08b1128adc26b7"
+    },
+    {
+      "file": "countries-50m.topo.json",
+      "bytes": 743433,
+      "features": 241,
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+      "licence": "world-atlas (ISC) — derived from Natural Earth, public domain (https://github.com/topojson/world-atlas)",
+      "sha256": "18e993e05e833fbb518a917e59da1100da51c4e05d7732b86ddf49836bae160d"
+    },
+    {
+      "file": "country-meta.json",
+      "bytes": 43886,
+      "features": 235,
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+      "licence": "Natural Earth — public domain (https://www.naturalearthdata.com/about/terms-of-use/) joined to world-atlas (ISC) — derived from Natural Earth, public domain (https://github.com/topojson/world-atlas)",
+      "sha256": "89f48b97431d40ebb54a4df18b473a15e513cb19374b4171f88d045b6082e728"
+    },
+    {
+      "file": "land-50m.topo.json",
+      "bytes": 550608,
+      "features": 1,
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+      "licence": "world-atlas (ISC) — derived from Natural Earth, public domain (https://github.com/topojson/world-atlas)",
+      "sha256": "01878eb42dac387d498989781f1fff33ac6cbf4608e4a84987b6e6774949afae"
+    },
+    {
+      "file": "rivers-50m.geo.json",
+      "bytes": 427557,
+      "features": 208,
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_rivers_lake_centerlines.geojson",
+      "licence": "Natural Earth — public domain (https://www.naturalearthdata.com/about/terms-of-use/)",
+      "sha256": "bb108162af4b2467e5dc3b9ecdf9ba060dd907991be60aa401e7fc839867567f"
+    },
+    {
+      "file": "rivers-index.json",
+      "bytes": 38021,
+      "features": 208,
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_rivers_lake_centerlines.geojson",
+      "licence": "Natural Earth — public domain (https://www.naturalearthdata.com/about/terms-of-use/)",
+      "sha256": "ca2e745557b0314f2624412fac4b1ea4cd46c7e461ff21268e288a2dd9f24319"
+    }
+  ]
+}
